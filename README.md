@@ -12,9 +12,9 @@
 
 **Now playing:** Expanding **windows-soc-lab** with Wazuh correlation rules, PCAP analysis, and MITRE ATT&CK-mapped investigations while pursuing Tier 1 SOC Analyst and Cybersecurity Analyst roles.
 
-#### ML Network Intrusion Detection System
+#### [ML Network Intrusion Detection System](https://github.com/atreus693/ml-nids)
 
-A Python project that analyzes packet captures, flags suspicious network traffic with machine learning, and explains what drove each alert.
+An offline Python system that uses Scapy to extract network flows from packet captures, scikit-learn to flag suspicious traffic, and SHAP to explain each alert.
 
 #### Scoreboard
 
