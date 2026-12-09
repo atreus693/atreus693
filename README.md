@@ -1,57 +1,60 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
-    <img src="./assets/pacman-hero-light.svg" alt="Navaneeth K. — Cybersecurity &amp; Detection Engineering. The animated maze maps a year of GitHub contributions, with a pellet for each day." width="100%">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
+  <img alt="Navaneeth K.: Cybersecurity &amp; Detection Engineering. Building Windows telemetry labs, SIEM rules, and Python security tools. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 11 contributions on 3 active days; best day 6; longest streak 1 day." src="./assets/pacman-hero-light.svg" width="100%">
+</picture>
 </p>
 
-<p align="center">
-  <strong>Navaneeth K. · Cybersecurity Analyst</strong>
-</p>
+<p align="center"><b>Navaneeth K.</b> · Cybersecurity Analyst · Cybersecurity &amp; Detection Engineering. Building Windows telemetry labs, SIEM rules, and Python security tools.</p>
+<p align="center"><a href="https://www.linkedin.com/in/navaneeth693"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+
+**Player 1.** I build hands-on security labs to answer practical questions about Windows telemetry, alert triage, and network defense. Previously a Cyber Security Intern at **SkillFied Mentor**, where I worked on security monitoring, phishing and log analysis, and vulnerability identification while completing my B.Tech in Computer Science (AI/ML).
+
+**Now playing:** Expanding **windows-soc-lab** with Wazuh correlation rules, PCAP analysis, and MITRE ATT&CK-mapped investigations while pursuing Tier 1 SOC Analyst and Cybersecurity Analyst roles.
+
+#### ML Network Intrusion Detection System
+
+A Python project that analyzes packet captures, flags suspicious network traffic with machine learning, and explains what drove each alert.
+
+#### Scoreboard
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/navaneeth693"><img src="./assets/links/linkedin.svg" alt="Connect on LinkedIn" width="93" height="28"></a>
-</p>
-
-## Player 1
-
-I build security labs to investigate Windows telemetry, triage alerts, and validate network detections. During my Cyber Security internship at **SkillFied Mentor**, I worked on security monitoring, phishing and log analysis, and vulnerability identification while completing my **B.Tech in Computer Science (AI/ML)**.
-
-I'm pursuing **Tier 1 SOC Analyst** and **Cybersecurity Analyst** roles.
-
-## Featured projects
-
-### [Windows SOC Lab](https://github.com/atreus693/windows-soc-lab)
-
-My current focus is expanding the lab with Wazuh correlation rules, packet-capture analysis, and MITRE ATT&CK-mapped investigations. The lab examines Windows network sign-ins using labeled test cases and an evidence timeline.
-
-- **[ARP Spoofer Detector](https://github.com/atreus693/arp-spoofer-detector)** · Detects ARP spoofing in Python, with results validated against a Wireshark capture.
-- **[Python Antivirus Simulator](https://github.com/atreus693/python-antivirus-simulator)** · Simulates antivirus scans and records structured logs for forensic review.
-- **[AI/ML Capstone](https://github.com/atreus693/final-project-AIML)** · B.Tech capstone experiments in Jupyter Notebook.
-
-## Contribution scoreboard
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
-    <img src="./assets/pacman-score-light.svg" alt="Arcade scoreboard. 11 contributions across 3 active days, with 6 contributions on the busiest day, December 9. The featured projects appear as ghosts, and Jupyter Notebook and Python appear as bonus items." width="100%">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
+  <img alt="Scoreboard. Meet the ghosts, one per featured project: windows-soc-lab, arp-spoofer-detector, python-antivirus-simulator, final-project-AIML. High scores: 11 contributions, 3 active days, a 1-day streak, 6 on the best day (December 9), 0 stars, 0 followers, 3 years on GitHub. Bonus items, the languages: Jupyter Notebook 97%, Python 3%." src="./assets/pacman-score-light.svg" width="100%">
+</picture>
 </p>
 
 <details>
-<summary>How to read the arcade board</summary>
+<summary><sub>How to read the board</sub></summary>
 
-- Each column is a week, and each row is a weekday. Larger pellets mark busier days. Power pellets mark the busiest days.
-- The four ghosts represent the featured projects. The demo follows the maze, collects a power pellet, and chases the ghosts.
-- The scoreboard shows the contribution snapshot used to generate the artwork, along with streak, repository stars, and languages by share of code.
+- **The maze is your year:** one column per week of the last 12 months and one row per weekday (Sunday on top), like the contribution calendar. Every day is a pellet, bigger and brighter on busier days; a faint dot is a day off.
+- **Power pellets** are your busiest days. In the demo, the chomper eats its way to one of them and powers up.
+- **The ghosts** are your featured repos, one each. Once it's powered up, the chomper eats them, and each one pops its stars before floating home to the pen.
+- **The walls** are generated from your username and mirrored like an arcade board, so every board is different. The tunnel on Wednesdays wraps around.
+- **HUD:** the score is your contributions over the year, alongside your best day, your longest streak, and your level: years on GitHub.
+- **High scores** are your numbers, ranked the way an arcade ranks them. **Bonus items** are your languages by share of code.
 
-Artwork adapted from the [Pac-Man template](https://github.com/Dr-At0mic/README-Templates). The graphics respect your system's reduced-motion setting.
+<sub>Artwork: original animated SVG, generated by README Templates · template: Pacman. Motion stops if your system asks for reduced motion.</sub>
 
 </details>
 
+#### The ghosts
+
+- **[windows-soc-lab](https://github.com/atreus693/windows-soc-lab)** · Investigating Windows network sign-ins with Wazuh, labeled test cases, and an evidence timeline.  
+  <sub>Python</sub>
+- **[arp-spoofer-detector](https://github.com/atreus693/arp-spoofer-detector)** · Python ARP spoofing detection tool validated via Wireshark packet capture.  
+  <sub>Python</sub>
+- **[python-antivirus-simulator](https://github.com/atreus693/python-antivirus-simulator)** · Python antivirus simulator generating structured forensic scan logs.  
+  <sub>Python</sub>
+- **[final-project-AIML](https://github.com/atreus693/final-project-AIML)** · B.Tech Computer Science (AI/ML) capstone notebook and experiments.  
+  <sub>Jupyter Notebook</sub>
+
+**Power-ups:** Jupyter Notebook · Python
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-end-dark.svg">
-    <img src="./assets/pacman-end-light.svg" alt="Arcade intermission. Thanks for playing!" width="100%">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-end-dark.svg">
+  <img alt="End card: an arcade intermission, a ghost chasing the chomper across the screen and a giant chomper chasing it back. Then the sign-off: Thanks for playing!" src="./assets/pacman-end-light.svg" width="100%">
+</picture>
 </p>
