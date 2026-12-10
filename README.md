@@ -21,7 +21,7 @@ An offline Python system that uses Scapy to extract network flows from packet ca
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
-  <img alt="Scoreboard. Meet the ghosts, one per featured project: windows-soc-lab, arp-spoofer-detector, python-antivirus-simulator, final-project-AIML, SentinelAI. High scores: 11 contributions, 3 active days, a 1-day streak, 6 on the best day (December 9), 0 stars, 0 followers, 3 years on GitHub. Bonus items, the languages: Jupyter Notebook 97%, Python 3%." src="./assets/pacman-score-light.svg" width="100%">
+  <img alt="Scoreboard. Meet the ghosts, one per featured project: windows-soc-lab, arp-spoofer-detector, python-antivirus-simulator, final-project-AIML, SentinelAI, ml-nids. High scores: 11 contributions, 3 active days, a 1-day streak, 6 on the best day (December 9), 0 stars, 0 followers, 3 years on GitHub. Bonus items, the languages: Jupyter Notebook 97%, Python 3%." src="./assets/pacman-score-light.svg" width="100%">
 </picture>
 </p>
 
@@ -50,6 +50,8 @@ An offline Python system that uses Scapy to extract network flows from packet ca
 - **[final-project-AIML](https://github.com/atreus693/final-project-AIML)** · B.Tech Computer Science (AI/ML) capstone notebook and experiments.  
   <sub>Jupyter Notebook</sub>
 - **[SentinelAI](https://github.com/atreus693/SentinelAI)** · A local-first SIEM with a React dashboard for reviewing alerts and optional local AI for investigating them.<br>
+  <sub>Python</sub>
+- **[ML Network Intrusion Detection System](https://github.com/atreus693/ml-nids)** · Flags suspicious flows in packet captures and explains each alert with SHAP.<br>
   <sub>Python</sub>
 
 **Power-ups:** Jupyter Notebook · Python
